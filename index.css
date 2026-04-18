@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #111;
+  color: white;
+}
+
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #22ceae;
+}
+
+.nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.about-page {
+  background: linear-gradient(135deg, #05d671, #2a5298);
+}
+
+.skills-page {
+  background: linear-gradient(135deg, #64f31c, #d619d9);
+}
+
+.projects-page {
+  background: linear-gradient(135deg, #e01212, #8c950b);
+}
+
+.contact-page {
+  background: linear-gradient(135deg, #0d0d99, #d9dcdf);
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid cyan;
+  margin-bottom: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: cyan;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-buttons {
+  margin-top: 20px;
+}
+
+.top-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.bottom-button {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  background: cyan;
+  color: black;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.hero-buttons a:hover {
+  background: white;
+  transform: scale(1.05);
+}
+
+.resume-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 18px;
+  background: cyan;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.resume-btn:hover {
+  background: white;
+}
+
+section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.cards div {
+  background: #69b5c3;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 150px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2a2929;
+}
